@@ -1,0 +1,22 @@
+[package]
+name = "hnsw"
+version = "0.1.0"
+edition = "2024"
+authors = ["github.com/Dominik355"]
+
+[dependencies]
+rand = "0.9"
+
+# vector distances
+simsimd = "6.5.16"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+itertools = "0.14.0"
+rand_pcg = "0.10.2"
+indicatif = "0.18.4"
+
+[[bench]]
+name = "hnsw_bench"
+harness = false
+
